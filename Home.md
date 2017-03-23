@@ -1,5 +1,7 @@
 # 1) Team and Title Details
 
+![](wiki/Koala.jpg)
+
 ***
 
 # 2) Overview of the Gameplay
