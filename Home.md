@@ -5,6 +5,7 @@
 ***
 
 # 2) Overview of the Gameplay
+![](wiki/Penguins.jpg)
 
 ***
 
