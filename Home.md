@@ -1,6 +1,6 @@
-![](Tulips.jpg)# 1) Team and Title Details
+# 1) Team and Title Details
 
-![](Image/Tulips.jpg)
+![](Tulips.jpg)
 
 ***
 
