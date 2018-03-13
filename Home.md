@@ -6,7 +6,7 @@
 
 # 2) Overview of the Gameplay
 
-
+![](wiki/dancing.gif)
 ***
 
 # 3) Game Screens and flow
