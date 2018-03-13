@@ -1,6 +1,6 @@
 # 1) Team and Title Details
 
-![](wiki/Tulips.jpg)
+![](wiki/dancing.gif)
 
 ***
 
