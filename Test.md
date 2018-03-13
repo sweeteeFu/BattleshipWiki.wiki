@@ -1,2 +1,2 @@
 Hello
-![](wiki/Penguins.jpg)
+![](Penguins.jpg)
