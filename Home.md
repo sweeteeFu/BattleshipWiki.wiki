@@ -1,11 +1,11 @@
 # 1) Team and Title Details
 
-![](wiki/Koala.jpg)
+![](wiki/tree.jpg)
 
 ***
 
 # 2) Overview of the Gameplay
-![](wiki/Penguins.jpg)
+
 
 ***
 
