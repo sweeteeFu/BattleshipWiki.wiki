@@ -1,6 +1,6 @@
 # 1) Team and Title Details
 
-![](/Image/Tulips.jpg)
+![](wiki/Image/Tulips.jpg)
 
 ***
 
